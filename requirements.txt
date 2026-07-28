@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+playwright
+pandas
+gspread
+oauth2client
+APScheduler
+python-dotenv
